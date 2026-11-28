@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01"
+        "🇰🇿 KZ 01",
+        "🇰🇿 KZ 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01"
+        "🇰🇿 KZ 01",
+        "🇰🇿 KZ 02"
       ],
       "url": "https://www.google.com/generate_204"
     },
