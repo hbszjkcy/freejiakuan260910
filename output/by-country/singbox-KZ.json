@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (家宽)"
+        "🇰🇿 KZ 01",
+        "🇰🇿 KZ 02",
+        "🇰🇿 KZ 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (家宽)"
+        "🇰🇿 KZ 01",
+        "🇰🇿 KZ 02",
+        "🇰🇿 KZ 03"
       ],
       "url": "https://www.google.com/generate_204"
     },
