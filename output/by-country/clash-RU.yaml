@@ -24,116 +24,61 @@ proxies:
   servername: szqbx-ru-77dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 03
   type: vless
-  server: 147.45.175.81
+  server: 136.148.83.69
   port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: wsru
-    headers:
-      Host: xsru2.freeddns.org
+  servername: szqbx-ru-77dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 04
   type: vless
-  server: 136.148.83.71
+  server: 164.37.224.51
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: wccfu-ru-79dc.my-fade.cloud
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 05
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 06
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 07
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 08
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 09
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 10
   type: ss
   server: 194.87.69.12
   port: 18443
   cipher: aes-256-gcm
   password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 11
+- name: 🇷🇺 俄罗斯 (Russia) 06
   type: vless
-  server: 136.148.83.71
+  server: leviko-ru0379.shopingggg.ir
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 12
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: leviko-ru0379.shopingggg.ir
+- name: 🇷🇺 俄罗斯 (Russia) 07
   type: vless
-  server: 136.148.83.70
+  server: 5.23.53.44
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 13
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 14
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 15
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 08
   type: vless
   server: 136.148.83.70
   port: 443
@@ -142,85 +87,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: aszbk-ru-78dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 16
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 17
+- name: 🇷🇺 俄罗斯 (Russia) 09
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 18
+- name: 🇷🇺 俄罗斯 (Russia) 10
   type: vless
-  server: 136.148.83.69
+  server: 5f3313t.de13.h1clayd.click
   port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+  uuid: 56eed8be-2e9d-4cc3-b07e-44eb3de95109
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 19
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 20
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 21
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 22
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 23
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 24
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
+  reality-opts:
+    public-key: qj3x7tp0rgUDhBdtTIuhKY7val2hO0moPpWwb7qo_wo
+  servername: 5f3313t.de13.h1clayd.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -236,20 +121,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 08
   - 🇷🇺 俄罗斯 (Russia) 09
   - 🇷🇺 俄罗斯 (Russia) 10
-  - 🇷🇺 俄罗斯 (Russia) 11
-  - 🇷🇺 俄罗斯 (Russia) 12
-  - 🇷🇺 俄罗斯 (Russia) 13
-  - 🇷🇺 俄罗斯 (Russia) 14
-  - 🇷🇺 俄罗斯 (Russia) 15
-  - 🇷🇺 俄罗斯 (Russia) 16
-  - 🇷🇺 俄罗斯 (Russia) 17
-  - 🇷🇺 俄罗斯 (Russia) 18
-  - 🇷🇺 俄罗斯 (Russia) 19
-  - 🇷🇺 俄罗斯 (Russia) 20
-  - 🇷🇺 俄罗斯 (Russia) 21
-  - 🇷🇺 俄罗斯 (Russia) 22
-  - 🇷🇺 俄罗斯 (Russia) 23
-  - 🇷🇺 俄罗斯 (Russia) 24
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -265,19 +136,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 08
   - 🇷🇺 俄罗斯 (Russia) 09
   - 🇷🇺 俄罗斯 (Russia) 10
-  - 🇷🇺 俄罗斯 (Russia) 11
-  - 🇷🇺 俄罗斯 (Russia) 12
-  - 🇷🇺 俄罗斯 (Russia) 13
-  - 🇷🇺 俄罗斯 (Russia) 14
-  - 🇷🇺 俄罗斯 (Russia) 15
-  - 🇷🇺 俄罗斯 (Russia) 16
-  - 🇷🇺 俄罗斯 (Russia) 17
-  - 🇷🇺 俄罗斯 (Russia) 18
-  - 🇷🇺 俄罗斯 (Russia) 19
-  - 🇷🇺 俄罗斯 (Russia) 20
-  - 🇷🇺 俄罗斯 (Russia) 21
-  - 🇷🇺 俄罗斯 (Russia) 22
-  - 🇷🇺 俄罗斯 (Russia) 23
-  - 🇷🇺 俄罗斯 (Russia) 24
 rules:
 - MATCH,PROXIES
