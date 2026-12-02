@@ -1,0 +1,64 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇹 LT 01
+  type: vless
+  server: 5.1.40.51
+  port: 2083
+  uuid: defca4fe-8922-40e6-8544-046b44ad2b4c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: onecloudstream.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 5.1.40.51
+- name: 🇱🇹 LT 02
+  type: vless
+  server: 89.40.0.183
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇱🇹 LT 03
+  type: vless
+  server: 5.1.40.51
+  port: 2083
+  uuid: defca4fe-8922-40e6-8544-046b44ad2b4c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: onecloudstream.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 5.1.40.51
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇹 LT 01
+  - 🇱🇹 LT 02
+  - 🇱🇹 LT 03
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇹 LT 01
+  - 🇱🇹 LT 02
+  - 🇱🇹 LT 03
+rules:
+- MATCH,PROXIES
