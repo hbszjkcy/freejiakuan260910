@@ -7,10 +7,7 @@
       "outbounds": [
         "auto",
         "🌐 其他地区 (Other) 01",
-        "🌐 其他地区 (Other) 02",
-        "🌐 其他地区 (Other) 03",
-        "🌐 其他地区 (Other) 04",
-        "🌐 其他地区 (Other) 05"
+        "🌐 其他地区 (Other) 02"
       ]
     },
     {
@@ -18,10 +15,7 @@
       "tag": "auto",
       "outbounds": [
         "🌐 其他地区 (Other) 01",
-        "🌐 其他地区 (Other) 02",
-        "🌐 其他地区 (Other) 03",
-        "🌐 其他地区 (Other) 04",
-        "🌐 其他地区 (Other) 05"
+        "🌐 其他地区 (Other) 02"
       ],
       "url": "https://www.google.com/generate_204"
     },
