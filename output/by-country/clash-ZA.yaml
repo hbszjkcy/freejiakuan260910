@@ -5,13 +5,86 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01
+  type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 161.123.241.15
+- name: 🇿🇦 ZA 02
+  type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 161.123.241.15
+- name: 🇿🇦 ZA 03
+  type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 161.123.241.15
+- name: 🇿🇦 ZA 04
   type: ss
   server: 102.37.156.224
   port: 443
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
-- name: 🇿🇦 ZA 02
+- name: 🇿🇦 ZA 05
+  type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇿🇦 ZA 06
+  type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇿🇦 ZA 07
+  type: ss
+  server: 161.123.241.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇿🇦 ZA 08
+  type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇿🇦 ZA 09
   type: ss
   server: 102.133.165.160
   port: 16233
@@ -25,6 +98,13 @@ proxy-groups:
   - AUTO
   - 🇿🇦 ZA 01
   - 🇿🇦 ZA 02
+  - 🇿🇦 ZA 03
+  - 🇿🇦 ZA 04
+  - 🇿🇦 ZA 05
+  - 🇿🇦 ZA 06
+  - 🇿🇦 ZA 07
+  - 🇿🇦 ZA 08
+  - 🇿🇦 ZA 09
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -32,5 +112,12 @@ proxy-groups:
   proxies:
   - 🇿🇦 ZA 01
   - 🇿🇦 ZA 02
+  - 🇿🇦 ZA 03
+  - 🇿🇦 ZA 04
+  - 🇿🇦 ZA 05
+  - 🇿🇦 ZA 06
+  - 🇿🇦 ZA 07
+  - 🇿🇦 ZA 08
+  - 🇿🇦 ZA 09
 rules:
 - MATCH,PROXIES

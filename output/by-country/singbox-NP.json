@@ -6,14 +6,28 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇵 NP 01"
+        "🇳🇵 NP 01",
+        "🇳🇵 NP 02",
+        "🇳🇵 NP 03",
+        "🇳🇵 NP 04",
+        "🇳🇵 NP 05",
+        "🇳🇵 NP 06",
+        "🇳🇵 NP 07",
+        "🇳🇵 NP 08"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇵 NP 01"
+        "🇳🇵 NP 01",
+        "🇳🇵 NP 02",
+        "🇳🇵 NP 03",
+        "🇳🇵 NP 04",
+        "🇳🇵 NP 05",
+        "🇳🇵 NP 06",
+        "🇳🇵 NP 07",
+        "🇳🇵 NP 08"
       ],
       "url": "https://www.google.com/generate_204"
     },
