@@ -6,16 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇺 HU 01",
-        "🇭🇺 HU 02"
+        "🇮🇪 IE 01",
+        "🇮🇪 IE 02",
+        "🇮🇪 IE 03",
+        "🇮🇪 IE 04"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇺 HU 01",
-        "🇭🇺 HU 02"
+        "🇮🇪 IE 01",
+        "🇮🇪 IE 02",
+        "🇮🇪 IE 03",
+        "🇮🇪 IE 04"
       ],
       "url": "https://www.google.com/generate_204"
     },
