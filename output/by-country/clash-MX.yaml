@@ -28,7 +28,7 @@ proxies:
   servername: 151.242.20.15
 - name: 🇲🇽 MX 03
   type: ss
-  server: 151.242.20.36
+  server: 151.242.20.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -41,6 +41,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇽 MX 05
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 06
   type: vmess
   server: 151.242.20.15
   port: 11371
@@ -61,6 +68,7 @@ proxy-groups:
   - 🇲🇽 MX 03
   - 🇲🇽 MX 04
   - 🇲🇽 MX 05
+  - 🇲🇽 MX 06
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +79,6 @@ proxy-groups:
   - 🇲🇽 MX 03
   - 🇲🇽 MX 04
   - 🇲🇽 MX 05
+  - 🇲🇽 MX 06
 rules:
 - MATCH,PROXIES
