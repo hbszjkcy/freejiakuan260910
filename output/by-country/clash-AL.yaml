@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇱 AL 01
   type: vless
-  server: 78.232.32.197
+  server: 5.78.24.42
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -42,6 +42,15 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 05
   type: vless
+  server: 78.232.32.197
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: y0ag4t.qevdul.ir
+- name: 🇦🇱 AL 06
+  type: vless
   server: 78.232.5.178
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
@@ -59,6 +68,7 @@ proxy-groups:
   - 🇦🇱 AL 03
   - 🇦🇱 AL 04
   - 🇦🇱 AL 05
+  - 🇦🇱 AL 06
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +79,6 @@ proxy-groups:
   - 🇦🇱 AL 03
   - 🇦🇱 AL 04
   - 🇦🇱 AL 05
+  - 🇦🇱 AL 06
 rules:
 - MATCH,PROXIES
