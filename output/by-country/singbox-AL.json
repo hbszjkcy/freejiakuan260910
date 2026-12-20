@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽)"
+        "🇦🇱 AL 01",
+        "🇦🇱 AL 02",
+        "🇦🇱 AL 03",
+        "🇦🇱 AL 04"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽)"
+        "🇦🇱 AL 01",
+        "🇦🇱 AL 02",
+        "🇦🇱 AL 03",
+        "🇦🇱 AL 04"
       ],
       "url": "https://www.google.com/generate_204"
     },
