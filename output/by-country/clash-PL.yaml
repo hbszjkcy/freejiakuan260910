@@ -6,6 +6,15 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01
   type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 02
+  type: vless
   server: 144.31.171.1
   port: 443
   uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
@@ -13,20 +22,11 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 02
+- name: 🇵🇱 PL 03
   type: vless
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 03
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -42,9 +42,9 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -58,85 +58,6 @@ proxies:
   udp: true
 - name: 🇵🇱 PL 07
   type: vless
-  server: 78.232.2.237
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 08
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 09
-  type: vless
-  server: 78.232.4.205
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 10
-  type: vless
-  server: 212.189.119.151
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 11
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 12
-  type: vless
-  server: 212.189.119.153
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 13
-  type: vless
-  server: 78.232.6.168
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 14
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 15
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 16
-  type: vless
   server: 144.31.171.1
   port: 443
   uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
@@ -144,25 +65,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 17
+- name: 🇵🇱 PL 08
   type: vless
-  server: 78.232.4.117
+  server: 144.31.171.12
   port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 18
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 09
   type: vless
-  server: 78.232.5.178
+  server: 144.31.171.20
   port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 19
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 10
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 11
   type: vless
   server: 144.31.171.1
   port: 443
@@ -187,14 +115,6 @@ proxy-groups:
   - 🇵🇱 PL 09
   - 🇵🇱 PL 10
   - 🇵🇱 PL 11
-  - 🇵🇱 PL 12
-  - 🇵🇱 PL 13
-  - 🇵🇱 PL 14
-  - 🇵🇱 PL 15
-  - 🇵🇱 PL 16
-  - 🇵🇱 PL 17
-  - 🇵🇱 PL 18
-  - 🇵🇱 PL 19
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -211,13 +131,5 @@ proxy-groups:
   - 🇵🇱 PL 09
   - 🇵🇱 PL 10
   - 🇵🇱 PL 11
-  - 🇵🇱 PL 12
-  - 🇵🇱 PL 13
-  - 🇵🇱 PL 14
-  - 🇵🇱 PL 15
-  - 🇵🇱 PL 16
-  - 🇵🇱 PL 17
-  - 🇵🇱 PL 18
-  - 🇵🇱 PL 19
 rules:
 - MATCH,PROXIES
