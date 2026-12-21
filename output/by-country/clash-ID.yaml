@@ -54,85 +54,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 06
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 07
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 08
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 09
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 10
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 11
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 12
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 13
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -143,10 +66,43 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇩 ID 14
+- name: 🇮🇩 ID 07
   type: vmess
   server: 87.229.48.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 08
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 09
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 10
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -169,10 +125,6 @@ proxy-groups:
   - 🇮🇩 ID 08
   - 🇮🇩 ID 09
   - 🇮🇩 ID 10
-  - 🇮🇩 ID 11
-  - 🇮🇩 ID 12
-  - 🇮🇩 ID 13
-  - 🇮🇩 ID 14
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -188,9 +140,5 @@ proxy-groups:
   - 🇮🇩 ID 08
   - 🇮🇩 ID 09
   - 🇮🇩 ID 10
-  - 🇮🇩 ID 11
-  - 🇮🇩 ID 12
-  - 🇮🇩 ID 13
-  - 🇮🇩 ID 14
 rules:
 - MATCH,PROXIES

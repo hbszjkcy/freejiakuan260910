@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 02
   type: vmess
   server: 147.136.86.6
@@ -25,11 +25,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇳🇵 NP 03
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -38,17 +38,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇳🇵 NP 04
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 05
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -59,6 +48,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇳🇵 NP 05
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇳🇵 NP 06
   type: vmess
   server: 147.136.86.6
@@ -69,18 +65,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 07
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 147.136.86.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇳🇵 NP 08
   type: vmess
   server: 147.136.86.6
@@ -103,6 +95,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇵 NP 10
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 11
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 12
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,6 +142,9 @@ proxy-groups:
   - 🇳🇵 NP 07
   - 🇳🇵 NP 08
   - 🇳🇵 NP 09
+  - 🇳🇵 NP 10
+  - 🇳🇵 NP 11
+  - 🇳🇵 NP 12
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +159,8 @@ proxy-groups:
   - 🇳🇵 NP 07
   - 🇳🇵 NP 08
   - 🇳🇵 NP 09
+  - 🇳🇵 NP 10
+  - 🇳🇵 NP 11
+  - 🇳🇵 NP 12
 rules:
 - MATCH,PROXIES
