@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01
+- name: 🇮🇷 IR 01
   type: vless
-  server: 104.26.14.111
+  server: 194.60.230.149
   port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lfk45ky1.zibayeman.com
+  servername: uk.safebridge.ir
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: lfk45ky1.zibayeman.com
+      Host: uk.safebridge.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01
+  - 🇮🇷 IR 01
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01
+  - 🇮🇷 IR 01
 rules:
 - MATCH,PROXIES
