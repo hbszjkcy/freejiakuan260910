@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01"
+        "🇺🇸 美国 (United States) 01 (家宽)",
+        "🇻🇳 VN 02 (家宽)",
+        "🇻🇳 VN 03 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01"
+        "🇺🇸 美国 (United States) 01 (家宽)",
+        "🇻🇳 VN 02 (家宽)",
+        "🇻🇳 VN 03 (家宽)"
       ],
       "url": "https://www.google.com/generate_204"
     },
