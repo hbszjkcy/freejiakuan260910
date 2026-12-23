@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01"
+        "🇱🇺 LU 01",
+        "🇱🇺 LU 02",
+        "🇱🇺 LU 03",
+        "🇱🇺 LU 04"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01"
+        "🇱🇺 LU 01",
+        "🇱🇺 LU 02",
+        "🇱🇺 LU 03",
+        "🇱🇺 LU 04"
       ],
       "url": "https://www.google.com/generate_204"
     },

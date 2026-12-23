@@ -6,14 +6,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇹 PT 01"
+        "🇵🇹 PT 01",
+        "🇵🇹 PT 02",
+        "🇵🇹 PT 03",
+        "🇵🇹 PT 04",
+        "🇵🇹 PT 05",
+        "🇵🇹 PT 06"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇹 PT 01"
+        "🇵🇹 PT 01",
+        "🇵🇹 PT 02",
+        "🇵🇹 PT 03",
+        "🇵🇹 PT 04",
+        "🇵🇹 PT 05",
+        "🇵🇹 PT 06"
       ],
       "url": "https://www.google.com/generate_204"
     },

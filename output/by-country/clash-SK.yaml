@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02
   type: vmess
-  server: 178.83.150.6
-  port: 11371
+  server: 178.83.150.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,7 +28,51 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 03
   type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 04
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 05
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 06
+  type: vmess
   server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 07
+  type: vmess
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -45,6 +89,10 @@ proxy-groups:
   - 🇸🇰 SK 01
   - 🇸🇰 SK 02
   - 🇸🇰 SK 03
+  - 🇸🇰 SK 04
+  - 🇸🇰 SK 05
+  - 🇸🇰 SK 06
+  - 🇸🇰 SK 07
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +101,9 @@ proxy-groups:
   - 🇸🇰 SK 01
   - 🇸🇰 SK 02
   - 🇸🇰 SK 03
+  - 🇸🇰 SK 04
+  - 🇸🇰 SK 05
+  - 🇸🇰 SK 06
+  - 🇸🇰 SK 07
 rules:
 - MATCH,PROXIES
