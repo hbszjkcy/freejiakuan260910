@@ -8,7 +8,9 @@
         "auto",
         "🇵🇹 PT 01",
         "🇵🇹 PT 02",
-        "🇵🇹 PT 03"
+        "🇵🇹 PT 03",
+        "🇵🇹 PT 04",
+        "🇵🇹 PT 05"
       ]
     },
     {
@@ -17,7 +19,9 @@
       "outbounds": [
         "🇵🇹 PT 01",
         "🇵🇹 PT 02",
-        "🇵🇹 PT 03"
+        "🇵🇹 PT 03",
+        "🇵🇹 PT 04",
+        "🇵🇹 PT 05"
       ],
       "url": "https://www.google.com/generate_204"
     },
