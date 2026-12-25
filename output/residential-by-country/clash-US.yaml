@@ -4,33 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇿 KZ 01
-  type: vmess
-  server: 89.44.193.52
+- name: 🇺🇸 美国 (United States) 01 (家宽)
+  type: vless
+  server: 2.27.243.120
   port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /7788/secret
-    headers:
-      Host: ''
+  servername: germanyhetz.onlineblog.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇿 KZ 01
+  - 🇺🇸 美国 (United States) 01 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇿 KZ 01
+  - 🇺🇸 美国 (United States) 01 (家宽)
 rules:
 - MATCH,PROXIES
