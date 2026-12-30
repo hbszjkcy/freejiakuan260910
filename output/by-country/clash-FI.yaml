@@ -5,14 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01
-  type: vless
-  server: s.vnexjet.ir
-  port: 9443
-  uuid: VnexVpn
+  type: vmess
+  server: 107.149.35.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: s.vnexjet.ir
+  servername: ''
 - name: 🇫🇮 FI 02
   type: vless
   server: s.vnexjet.ir
@@ -50,16 +52,14 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇫🇮 FI 06
-  type: vmess
-  server: 107.149.35.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: s.vnexjet.ir
 proxy-groups:
 - name: PROXIES
   type: select
