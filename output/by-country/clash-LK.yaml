@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01
   type: vmess
-  server: 95.134.118.15
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,8 +17,19 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 02
   type: vmess
-  server: 95.134.118.15
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 03
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -26,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇰 LK 03
+- name: 🇱🇰 LK 04
   type: vmess
   server: 95.134.118.17
   port: 1270
@@ -37,21 +48,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 04
-  type: vmess
-  server: 95.134.118.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇱🇰 LK 05
   type: vmess
-  server: 95.134.118.8
-  port: 1270
+  server: 95.134.118.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 06
   type: vmess
-  server: 95.134.118.8
+  server: 95.134.118.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,18 +69,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇰 LK 07
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 07
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇱🇰 LK 08
   type: vmess
   server: 95.134.118.6
@@ -94,8 +90,8 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 09
   type: vmess
-  server: 95.134.118.8
-  port: 1270
+  server: 158.173.246.98
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -113,7 +109,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇰 LK 11
   type: vmess
   server: 95.134.118.8
@@ -127,7 +123,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 12
   type: vmess
-  server: 95.134.118.17
+  server: 95.134.118.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -138,6 +134,17 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 13
   type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 14
+  type: vmess
   server: 95.134.118.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -146,14 +153,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 14
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 15
   type: ss
   server: 95.134.118.18
@@ -163,8 +163,8 @@ proxies:
   udp: true
 - name: 🇱🇰 LK 16
   type: vmess
-  server: 95.134.118.8
-  port: 1270
+  server: 95.134.118.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
