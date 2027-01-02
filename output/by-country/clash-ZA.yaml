@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.217.207.17
+  servername: ''
 - name: 🇿🇦 ZA 06
   type: vmess
   server: 217.217.207.17
@@ -61,7 +61,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 217.217.207.17
 proxy-groups:
 - name: PROXIES
   type: select
